@@ -286,3 +286,242 @@
 	background-color: #fff;
 	background-image: url("brands/iow-steam-railway.jpg");
 }
+
+/* heavy rail (added) */
+.tfl-overground {
+	background-color: #fff;
+	background-image: url("brands/tfl-overground.svg");
+}
+
+.eurostar {
+	background-color: #fff;
+	background-image: url("brands/eurostar.svg");
+}
+
+.sncb-nmbs {
+	background-color: #fff;
+	background-image: url("brands/sncb-nmbs.svg");
+}
+
+.szu {
+	background-color: #fff;
+	background-image: url("brands/szu.svg");
+}
+
+.s-dostbahn {
+	background-color: #fff;
+	background-image: url("brands/sudostbahn.svg");
+}
+
+.rhb {
+	background-color: #fff;
+	background-image: url("brands/rhb.svg");
+}
+
+.trenitalia {
+	background-color: #fff;
+	background-image: url("brands/trenitalia.svg");
+}
+
+.trenord {
+	background-color: #fff;
+	background-image: url("brands/trenord.svg");
+}
+
+.m-v {
+	background-color: #fff;
+	background-image: url("brands/mav.svg");
+}
+
+.m-v-h-v {
+	background-color: #fff;
+	background-image: url("brands/mav-hev.svg");
+}
+
+.skm-warszawa {
+	background-color: #fff;
+	background-image: url("brands/skm-warszawa.svg");
+}
+
+.koleje-mazowieckie {
+	background-color: #fff;
+	background-image: url("brands/koleje-mazowieckie.svg");
+}
+
+.koleje-ma--opolskie, .koleje-ma-opolskie {
+	background-color: #fff;
+	background-image: url("brands/koleje-malopolskie.png");
+}
+
+.polregio {
+	background-color: #fff;
+	background-image: url("brands/polregio.jpg");
+}
+
+.pkp-intercity {
+	background-color: #fff;
+	background-image: url("brands/pkp-intercity.svg");
+}
+
+.wkd--warszawska-kolej-dojazdowa- {
+	background-color: #fff;
+	background-image: url("brands/wkd.svg");
+}
+
+/* metros & trams (added) */
+.mtr {
+	background-color: #fff;
+	background-image: url("brands/mtr.svg");
+}
+
+.hong-kong-tramways {
+	background-color: #fff;
+	background-image: url("brands/hong-kong-tramways.svg");
+}
+
+.macau-light-rapid-transit {
+	background-color: #fff;
+	background-image: url("brands/macau-lrt.svg");
+}
+
+.mpk-krak--w, .mpk-krak-w {
+	background-color: #fff;
+	background-image: url("brands/mpk-krakow.svg");
+}
+
+.tramwaje-warszawskie {
+	background-color: #fff;
+	background-image: url("brands/tramwaje-warszawskie.svg");
+}
+
+.metro-warszawskie {
+	background-color: #fff;
+	background-image: url("brands/metro-warszawskie.svg");
+}
+
+.bkk-metro {
+	background-color: #fff;
+	background-image: url("brands/bkk-metro.svg");
+}
+
+.bkk-tram {
+	background-color: #fff;
+	background-image: url("brands/bkk-tram.svg");
+}
+
+.atm {
+	background-color: #fff;
+	background-image: url("brands/atm-milano.svg");
+}
+
+.ret {
+	background-color: #fff;
+	background-image: url("brands/ret.svg");
+}
+
+.gvb-metro {
+	background-color: #fff;
+	background-image: url("brands/gvb-metro.svg");
+}
+
+.wsw-schwebebahn {
+	background-color: #fff;
+	background-image: url("brands/wsw-schwebebahn.svg");
+}
+
+.u-bahn-hamburg {
+	background-color: #fff;
+	background-image: url("brands/u-bahn-hamburg.svg");
+}
+
+.zvv {
+	background-color: #fff;
+	background-image: url("brands/zvv.svg");
+}
+
+.edinburgh-trams {
+	background-color: #fff;
+	background-image: url("brands/edinburgh-trams.svg");
+}
+
+.tfl-tramlink {
+	background-color: #fff;
+	background-image: url("brands/tfl-tramlink.svg");
+}
+
+.gr-kallbanen {
+	background-color: #fff;
+	background-image: url("brands/grakallbanen.png");
+}
+
+/* boats & ferries (added) */
+.gvb-ferry {
+	background-color: #fff;
+	background-image: url("brands/gvb.svg");
+}
+
+.the--star--ferry-co--ltd- {
+	background-color: #fff;
+	background-image: url("brands/star-ferry.svg");
+}
+
+.sun-ferry {
+	background-color: #fff;
+	background-image: url("brands/sun-ferry.svg");
+}
+
+.turbojet {
+	background-color: #fff;
+	background-image: url("brands/turbojet.svg");
+}
+
+.eastern-ferry-company-limited, .pannenkoekenboot {
+	background-color: #fff;
+	background-image: url("brands/ferry-generic.svg");
+}
+
+/* cable cars, funiculars, buses & heritage (added) */
+.tfl-london-cable-car {
+	background-color: #fff;
+	background-image: url("brands/tfl-london-cable-car.svg");
+}
+
+.peak-tram-co- {
+	background-color: #fff;
+	background-image: url("brands/peak-tram-co.png");
+}
+
+.hastings-west-lift--hastings-bc- {
+	background-color: #fff;
+	background-image: url("brands/funicular-generic.svg");
+}
+
+.cityflyer--citybus- {
+	background-color: #fff;
+	background-image: url("brands/cityflyer.png");
+}
+
+.hzmb-shuttle-bus {
+	background-color: #fff;
+	background-image: url("brands/hzmb-shuttle-bus.png");
+}
+
+.hitrans {
+	background-color: #fff;
+	background-image: url("brands/bus-generic.svg");
+}
+
+.gyermekvas-t-budapest {
+	background-color: #fff;
+	background-image: url("brands/gyermekvasut-budapest.svg");
+}
+
+.spa-valley-railway,
+.ffestiniog-railway,
+.hastings-miniature-railway,
+.appleby-frodingham-railway,
+.conwy-county-borough-council,
+.postal-museum {
+	background-color: #fff;
+	background-image: url("brands/steam-train.svg");
+}
