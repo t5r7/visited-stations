@@ -19,4 +19,9 @@ by <a href="https://tomr.me">tom</a> &bull;
 // 	attribution: '© OpenStreetMap'
 // }).addTo(map);
 
-L.tileLayer('https://basemaps.cartocdn.com/rastertiles/dark_all/{z}/{x}/{y}{r}.png', { attribution: `tiles by <a href="https://carto.com/">Carto</a>${extraAtts}` }).addTo(map);;
+L.maplibreGL({
+	style: 'https://tiles.openfreemap.org/styles/dark',
+	attributionControl: {
+		customAttribution: `tiles by <a href="https://openfreemap.org/">OpenFreeMap</a> &copy; <a href="https://www.openmaptiles.org/">OpenMapTiles</a> &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>${extraAtts}`
+	}
+}).addTo(map);
