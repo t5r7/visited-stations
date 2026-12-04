@@ -111,6 +111,7 @@
 			margin: 1em 0;
 			padding: 0.5em;
 
+			background-color: #555;
 			color: #fff;
 		}
 
@@ -121,18 +122,19 @@
 
 		div#cover {
 			position: fixed;
-			top: 0;
-			left: 0;
-			padding: 1vh 1vw;
-			width: 98vw;
-			height: 98vh;
+			inset: 0;
+			padding: 1.5rem 1rem;
+			width: 100%;
+			height: 100dvh;
+			box-sizing: border-box;
+			overflow-y: auto;
 			background-color: #0009;
 			color: #fff;
 			text-align: center;
 
 			display: flex;
 			justify-content: center;
-			align-items: center;
+			align-items: safe center;
 			z-index: 9999;
 
 			transition: all 1s ease-out;
@@ -151,8 +153,10 @@
 			text-decoration: none;
 		}
 
-		div#cover a.button {
+		div#cover .button {
 			display: inline-block;
+			font: inherit;
+			cursor: pointer;
 			text-decoration: none;
 			background-color: #fff;
 			color: #000;
@@ -161,7 +165,7 @@
 			border: 2px solid #000;
 		}
 
-		div#cover a.button:hover {
+		div#cover .button:hover {
 			background-color: #111;
 			color: #fff;
 			border: 2px solid #00f;
@@ -186,7 +190,8 @@
 					This is a map of stations I've visited. A "visit" is defined as arriving at or departing from a station. Getting off and back on the same train doesn't count. Mainline railways, metro systems, trams, heritage railways, and some other oddities are included.
 				</p>
 
-				<a href="javascript:hideCover()" class="button">View &raquo;</a>
+				<button type="button" id="view-map-btn" class="button">View &raquo;</button>
+				<p id="station-count" style="font-size: 0.85em; opacity: 0.75; margin: 1em auto 0;">Loading stations&hellip;</p>
 
 				<hr>
 
@@ -201,7 +206,7 @@
 
 				<hr>
 
-				<p>2024<br>by <a href="https://tomr.me">tom</a></p>
+				<p>by <a href="https://tomr.me">tom</a></p>
 				
 				<p style="font-size: 0.8em; text-align: left; opacity: 0.8;">
 					Map powered by <a href="https://leafletjs.com/">Leaflet</a> and <a href="https://openfreemap.org/">OpenFreeMap</a><br>
@@ -221,10 +226,7 @@
 
 	<script src="countries.js"></script>
 	<script src="map.js"></script>
-	<script src="load-file.js"></script>
 	<script src="parse-lines.js"></script>
-
-	<script src="line-rendering/stations.js"></script>
-	<script src="line-rendering/add-connecting-lines.js"></script>
+	<script src="load-file.js"></script>
 </body>
 </html>

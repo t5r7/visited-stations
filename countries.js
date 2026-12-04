@@ -1,21 +1,75 @@
 let subdivisions = {};
 
+// RFC 4180 CSV parser (handles quoted fields, escaped quotes, and CRLF/LF)
+function parseCSV(text) {
+	const rows = [];
+	let row = [];
+	let field = "";
+	let inQuotes = false;
+
+	for (let i = 0; i < text.length; i++) {
+		const ch = text[i];
+
+		if (inQuotes) {
+			if (ch === '"') {
+				if (text[i + 1] === '"') {
+					field += '"';
+					i++;
+				} else {
+					inQuotes = false;
+				}
+			} else {
+				field += ch;
+			}
+		} else if (ch === '"') {
+			inQuotes = true;
+		} else if (ch === ",") {
+			row.push(field);
+			field = "";
+		} else if (ch === "\r" || ch === "\n") {
+			if (ch === "\r" && text[i + 1] === "\n") i++;
+			row.push(field);
+			field = "";
+			if (row.some(cell => cell.length > 0)) rows.push(row);
+			row = [];
+		} else {
+			field += ch;
+		}
+	}
+
+	if (field.length > 0 || row.length > 0) {
+		row.push(field);
+		if (row.some(cell => cell.length > 0)) rows.push(row);
+	}
+
+	return rows;
+}
+
 async function prepareSubdivisions() {
 	const csv = await fetch("IP2LOCATION-ISO3166-2.CSV");
+	if (!csv.ok) {
+		throw new Error(`Failed to load ISO 3166-2 subdivisions (${csv.status})`);
+	}
+
 	const text = await csv.text();
+	const rows = parseCSV(text);
 
-	for (const line of text.split("\n")) {
-		const cols = line.split(",");
+	for (let i = 1; i < rows.length; i++) {
+		const cols = rows[i];
+		if (!cols[0] || !cols[1] || !cols[2]) continue;
 
-		// "country_code","subdivision_name","code"
+		const countryCode = cols[0].trim();
+		const subdivision = cols[1].trim();
+		const rawCode = cols[2].trim();
 
-		if(!cols[0] || !cols[1] || !cols[2]) continue;
-		
-		const countryCode = cols[0].replace(/"/g, "");
-		const subdivision = cols[1].replace(/"/g, "");
-		const subdivisionCode = cols[2].replace(/[^A-Za-z0-9-]/g, "");
+		// Territories without ISO 3166-2 subdivisions use "-" (e.g. "HK","Hong Kong","-")
+		if (rawCode === "-") {
+			subdivisions[countryCode.toLowerCase()] = [countryCode, subdivision];
+			continue;
+		}
 
-		if(!subdivisionCode) continue;
+		const subdivisionCode = rawCode.replace(/[^A-Za-z0-9-]/g, "");
+		if (!subdivisionCode) continue;
 
 		subdivisions[subdivisionCode.toLowerCase()] = [countryCode, subdivision];
 	}

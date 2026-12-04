@@ -5,19 +5,11 @@ let map = L.map("map", {
 });
 
 let bounds = L.latLngBounds();
-let groups = [];
-let markers = [];
+let groups = {};
 
-// TODO: connecting lines should be an extra layer/overlay thing (hidden by default)
-// instead of this button and adding to the map directly
 const extraAtts = ` |
 by <a href="https://tomr.me">tom</a> &bull;
-<a href="https://github.com/t5r7/visited-stations-map">about &amp; source</a><span id="connecting-lines"> &bull;`;
-
-// L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-// 	maxZoom: 19,
-// 	attribution: '© OpenStreetMap'
-// }).addTo(map);
+<a href="https://github.com/t5r7/visited-stations">about &amp; source</a>`;
 
 L.maplibreGL({
 	style: 'https://tiles.openfreemap.org/styles/dark',

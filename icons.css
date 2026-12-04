@@ -1,7 +1,7 @@
 /* map marker */
 .station {
-	--icon-size: 16px;
-	--border-size: 2px;
+	--icon-size: 18px;
+	--border-size: 2.25px;
 
 	display: block;
 	width: var(--icon-size) !important;
@@ -24,9 +24,16 @@
 	box-shadow: 0 0 0 2px #fff, 0 0 0 4px #000;
 }
 
-.station:not(.no-aninate) {
+.station:not(.no-animate) {
 	opacity: 0;
 	animation: markerFadeIn 1s ease-in-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.station:not(.no-animate) {
+		opacity: 1;
+		animation: none;
+	}
 }
 
 @keyframes markerFadeIn {
@@ -76,6 +83,11 @@
 	background-color: #9c27b0;
 }
 
+.coach-intercity-bus {
+	border-color: #3949ab;
+	background-color: #3949ab;
+}
+
 /* brands */
 
 /* heavy rail */
@@ -103,7 +115,7 @@
 
 .-bb {
 	 background-color: #fff;
-	 background-image: url("brands/-bb.svg")
+	 background-image: url("brands/-bb.svg");
 }
 
 .sncf {
@@ -186,7 +198,7 @@
 
 .wiener-linien--wiener-stra-enbahn-, .wiener-linien--u-bahn-wien- {
 	background-color: #fff;
-	background-image: url("brands/wiener-linien.jpg")
+	background-image: url("brands/wiener-linien.jpg");
 }
 
 .-bb--s-bahn-wien- {
