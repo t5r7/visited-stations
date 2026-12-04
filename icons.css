@@ -294,8 +294,9 @@
 }
 
 .eurostar {
-	background-color: #fff;
-	background-image: url("brands/eurostar.svg");
+	background-color: #162e59;
+	background-image: url("brands/eurostar.png");
+	background-size: 105% !important;
 }
 
 .sncb-nmbs {
@@ -310,12 +311,13 @@
 
 .s-dostbahn {
 	background-color: #fff;
-	background-image: url("brands/sudostbahn.svg");
+	background-image: url("brands/sudostbahn.png");
 }
 
 .rhb {
-	background-color: #fff;
-	background-image: url("brands/rhb.svg");
+	background-color: #e30613;
+	background-image: url("brands/rhb.png");
+	background-size: 105% !important;
 }
 
 .trenitalia {
@@ -340,7 +342,7 @@
 
 .skm-warszawa {
 	background-color: #fff;
-	background-image: url("brands/skm-warszawa.svg");
+	background-image: url("brands/skm-warszawa.png");
 }
 
 .koleje-mazowieckie {
@@ -349,18 +351,19 @@
 }
 
 .koleje-ma--opolskie, .koleje-ma-opolskie {
-	background-color: #fff;
+	background-color: #36568b;
 	background-image: url("brands/koleje-malopolskie.png");
+	background-size: 105% !important;
 }
 
 .polregio {
 	background-color: #fff;
-	background-image: url("brands/polregio.jpg");
+	background-image: url("brands/polregio.png");
 }
 
 .pkp-intercity {
 	background-color: #fff;
-	background-image: url("brands/pkp-intercity.svg");
+	background-image: url("brands/pkp-intercity.png");
 }
 
 .wkd--warszawska-kolej-dojazdowa- {
@@ -386,12 +389,13 @@
 
 .mpk-krak--w, .mpk-krak-w {
 	background-color: #fff;
-	background-image: url("brands/mpk-krakow.svg");
+	background-image: url("brands/mpk-krakow.png");
 }
 
 .tramwaje-warszawskie {
-	background-color: #fff;
-	background-image: url("brands/tramwaje-warszawskie.svg");
+	background-color: #d91c16;
+	background-image: url("brands/tramwaje-warszawskie.png");
+	background-size: 105% !important;
 }
 
 .metro-warszawskie {
@@ -406,7 +410,7 @@
 
 .bkk-tram {
 	background-color: #fff;
-	background-image: url("brands/bkk-tram.svg");
+	background-image: url("brands/bkk-tram.png");
 }
 
 .atm {
@@ -436,7 +440,7 @@
 
 .zvv {
 	background-color: #fff;
-	background-image: url("brands/zvv.svg");
+	background-image: url("brands/zvv.png");
 }
 
 .edinburgh-trams {
@@ -475,9 +479,14 @@
 	background-image: url("brands/turbojet.svg");
 }
 
-.eastern-ferry-company-limited, .pannenkoekenboot {
+.eastern-ferry-company-limited {
 	background-color: #fff;
 	background-image: url("brands/ferry-generic.svg");
+}
+
+.pannenkoekenboot {
+	background-color: #fff;
+	background-image: url("brands/pannenkoekenboot.png");
 }
 
 /* cable cars, funiculars, buses & heritage (added) */
@@ -493,7 +502,7 @@
 
 .hastings-west-lift--hastings-bc- {
 	background-color: #fff;
-	background-image: url("brands/funicular-generic.svg");
+	background-image: url("brands/hastings-west-lift.png");
 }
 
 .cityflyer--citybus- {
@@ -508,7 +517,7 @@
 
 .hitrans {
 	background-color: #fff;
-	background-image: url("brands/bus-generic.svg");
+	background-image: url("brands/hitrans.png");
 }
 
 .gyermekvas-t-budapest {
@@ -516,12 +525,25 @@
 	background-image: url("brands/gyermekvasut-budapest.svg");
 }
 
-.spa-valley-railway,
-.ffestiniog-railway,
+.spa-valley-railway {
+	background-color: #fff;
+	background-image: url("brands/spa-valley-railway.png");
+}
+
+.ffestiniog-railway {
+	background-color: #fff;
+	background-image: url("brands/ffestiniog-railway.png");
+}
+
+.postal-museum {
+	background-color: #ea5b1b;
+	background-image: url("brands/postal-museum.png");
+	background-size: 105% !important;
+}
+
 .hastings-miniature-railway,
 .appleby-frodingham-railway,
-.conwy-county-borough-council,
-.postal-museum {
+.conwy-county-borough-council {
 	background-color: #fff;
 	background-image: url("brands/steam-train.svg");
 }
